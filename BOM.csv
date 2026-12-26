@@ -1,0 +1,35 @@
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes
+USB ESD protection USBLC6-2SC6,Part,2,0.00,0.00,https://www.hqonline.com/product-detail/esd-suppressor---tvs-diodes-st-usblc6-2sc6-2500274129,NextPCB,Grant,"1 per board, 2 boards"
+Infrared LED 940nm 0603 IR19-21C/TR8,Part,2,0.00,0.00,https://www.hqonline.com/product-detail/infrared-emission-tubes-everlight-ir19-21c-tr8-2500597085,NextPCB,Grant,"1 per board, 2 boards"
+White LED 0603 KT-0603W,Part,2,0.00,0.00,https://www.hqonline.com/product-detail/light-emitting-diode-led-kento-kt-0603w-2500409540,NextPCB,Grant,"1 per board, 2 boards"
+USB-C connector TYPE-C-31-M-12,Part,2,0.00,0.00,https://www.hqonline.com/product-detail/usb-connectors-hro-type-c-31-m-12-2500242159,NextPCB,Grant,"1 per board, 2 boards"
+Inductor 3.3uH AOTA-B201610S3R3-101-T,Part,2,0.00,0.00,https://www.hqonline.com/product-detail/power-inductors-abracon-aota-b201610s3r3-101-t-1036831242,NextPCB,Grant,"1 per board, 2 boards"
+Shield can MY-PBZ-01-R,Part,2,0.00,0.00,https://www.hqonline.com/product-detail/fasteners-accessories-myoung-my-pbz-01-r-2500437201,NextPCB,Grant,"1 per board, 2 boards"
+ToF sensor TMF8829-1A,Part,2,0.00,0.00,https://www.digikey.com/en/products/detail/ams-osram-usa-inc/TMF8829-1A-OLGA18-LF-T-RDP/28959437,NextPCB,Grant,"1 per board, 2 boards"
+Microcontroller RP2354A,Part,2,0.00,0.00,https://www.digikey.com/en/products/detail/raspberry-pi/SC1511-A4/28172162,NextPCB,Grant,"1 per board, 2 boards"
+3.3V LDO regulator AP2112K-3.3TRG1,Part,2,0.00,0.00,https://www.hqonline.com/product-detail/linear-voltage-regulators---ldos-diodes-ap2112k-3-3trg1-2500217703,NextPCB,Grant,"1 per board, 2 boards"
+Load switch TPS22917DBVR,Part,2,0.00,0.00,https://www.hqonline.com/product-detail/power-distribution-switches-ti-tps22917dbvr-2500356754,NextPCB,Grant,"1 per board, 2 boards"
+Crystal 12MHz ABM8-272-T3,Part,2,0.00,0.00,https://www.hqonline.com/product-detail/passive-crystal-oscillators-abracon-abm8-272-t3-2500415425,NextPCB,Grant,"1 per board, 2 boards"
+Capacitor 4.7uF 0402 CL05A475MP5NRNC,Part,14,0.00,0.00,https://www.hqonline.com/product-detail/chip-capacitor--mlcc--samsung-cl05a475mp5nrnc-2500015338,NextPCB,Grant,"7 per board, 2 boards"
+Capacitor 15pF C0G 0402 0402CG150J500NT,Part,4,0.00,0.00,https://www.hqonline.com/product-detail/chip-capacitor--mlcc--fh-0402cg150j500nt-2500236116,NextPCB,Grant,"2 per board, 2 boards"
+Capacitor 1uF 0402 CL05A105KA5NQNC,Part,10,0.00,0.00,https://www.hqonline.com/product-detail/chip-capacitor--mlcc--samsung-cl05a105ka5nqnc-2500216170,NextPCB,Grant,"5 per board, 2 boards"
+Capacitor 100nF 0402 CL05B104KO5NNNC,Part,20,0.00,0.00,https://www.hqonline.com/product-detail/chip-capacitor--mlcc--samsung-cl05b104ko5nnnc-2500015758,NextPCB,Grant,"10 per board, 2 boards"
+Capacitor 100nF 50V 0402 CL05B104KB54PNC,Part,2,0.00,0.00,https://www.hqonline.com/product-detail/chip-capacitor--mlcc--samsung-cl05b104kb54pnc-2500327866,NextPCB,Grant,"1 per board, 2 boards"
+Resettable fuse 0805 BSMD0805-035-6V,Part,2,0.00,0.00,https://www.hqonline.com/product-detail/ptc-resettable-fuses-bhfuse-bsmd0805-035-6v-2500585195,NextPCB,Grant,"1 per board, 2 boards"
+Resistor 5.1k ohm 0402 1% 0402WGF5101TCE,Part,4,0.00,0.00,https://www.hqonline.com/product-detail/chip-resistors-uniohm-0402wgf5101tce-2500224266,NextPCB,Grant,"2 per board, 2 boards"
+Resistor 27 ohm 0402 1% 0402WGF270JTCE,Part,4,0.00,0.00,https://www.hqonline.com/product-detail/chip-resistors-uniohm-0402wgf270jtce-2500224280,NextPCB,Grant,"2 per board, 2 boards"
+Resistor 33 ohm 0402 1% 0402WGF330JTCE,Part,10,0.00,0.00,https://www.hqonline.com/product-detail/chip-resistors-uniohm-0402wgf330jtce-2500224299,NextPCB,Grant,"5 per board, 2 boards"
+Resistor 1k ohm 0402 1% 0402WGF1001TCE,Part,6,0.00,0.00,https://www.hqonline.com/product-detail/chip-resistors-uniohm-0402wgf1001tce-2500224250,NextPCB,Grant,"3 per board, 2 boards"
+Resistor 10k ohm 0402 1% 0402WGF1002TCE,Part,6,0.00,0.00,https://www.hqonline.com/product-detail/chip-resistors-uniohm-0402wgf1002tce-2500224246,NextPCB,Grant,"3 per board, 2 boards"
+Resistor 22k ohm 0402 1% 0402WGF2202TCE,Part,2,0.00,0.00,https://www.hqonline.com/product-detail/chip-resistors-uniohm-0402wgf2202tce-2500224274,NextPCB,Grant,"1 per board, 2 boards"
+Resistor 220k ohm 0402 1% 0402WGF2203TCE,Part,2,0.00,0.00,https://www.hqonline.com/product-detail/chip-resistors-uniohm-0402wgf2203tce-2500224717,NextPCB,Grant,"1 per board, 2 boards"
+Resistor 2.2M ohm 0402 1% 0402WGF2204TCE,Part,2,0.00,0.00,https://www.hqonline.com/product-detail/chip-resistors-uniohm-0402wgf2204tce-2500224276,NextPCB,Grant,"1 per board, 2 boards"
+Resistor 2.2 ohm 0603 5% ESR03EZPJ2R2,Part,2,0.00,0.00,https://www.hqonline.com/product-detail/chip-resistors-rohm-esr03ezpj2r2-1002571808,NextPCB,Grant,"1 per board, 2 boards"
+Resistor 100 ohm 0402 1% 0402WGF1000TCE,Part,2,0.00,0.00,https://www.hqonline.com/product-detail/chip-resistors-uniohm-0402wgf1000tce-2500224252,NextPCB,Grant,"1 per board, 2 boards"
+"Components, 27 types",Part,1,41.85,41.85,https://www.nextpcb.com/pcb-assembly-quote,NextPCB,Grant,estimate
+PCB,PCB,1,25.23,25.23,https://www.nextpcb.com/pcb-quote,NextPCB,Grant,5 board
+"PCB assembly, 2 boards",PCB,1,50.00,50.00,https://www.nextpcb.com/pcb-assembly-quote,NextPCB,Grant,estimate
+Aluminium foil tape,Local store,1,0.75,0.75,,Daiso,Grant,"local store · KRW 1,000"
+Shipping,Shipping,1,25.12,25.12,https://www.nextpcb.com/pcb-assembly-quote,NextPCB,Paying myself,DHL
+Total,,,,142.95,,,,
+Grant total,,,,117.83,,,,
